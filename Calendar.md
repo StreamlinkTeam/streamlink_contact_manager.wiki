@@ -1,1 +1,25 @@
-Welcome to the streamlink_contact_manager wiki!
+# vue générique
+
+> S1: Ajouter un candidat 
+
+ * **S1.1 Ajouter les informations générales et complémentaires:**
+ * **S1.2 Ajouter les informations contractuelles et Contrat RH proposé:**
+ * **S1.3 Ajouter les compétences techniques:** 
+ * **S1.4 Ajouter des pieces jointe(CV,Lettre,Diplôme,...)**
+> S2: Scan CV
+
+> S3: Modifier Candidat
+
+> S4: Consulter Candidat:
+
+En tant que **responsable RH** je voudrais avoir la possibilité je **visualiser** les détails d'un candidats et faire les actions suivantes:
+1. Convertir
+2. Supprimer
+3. Changer Statut
+4. Commenter 
+5. mettre a jour un CV
+6. Modifier profil
+
+En tant que recruteur je voudrais avoir la possibilité je visualiser les détails d'un candidats et de commenter cette candidature. 
+
+> S5: Supprimer un candidat:
