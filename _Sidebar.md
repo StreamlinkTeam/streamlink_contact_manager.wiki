@@ -1,5 +1,6 @@
-# Wiki
-* [Home](https://github.com/StreamlinkTeam/streamlink_contact_manager.wiki.git)
+**Wiki**
+* [Home](https://github.com/StreamlinkTeam/streamlink_contact_manager/wiki)
 
-# Calendar
-[Specification](https://github.com/StreamlinkTeam/streamlink_contact_manager.wiki.git)
+**Calendar**
+* [Candidat Spec](https://github.com/StreamlinkTeam/streamlink_contact_manager/wiki/Module-Candidats)
+* [Candidat Stories](https://github.com/StreamlinkTeam/streamlink_contact_manager/wiki/Calendar)
