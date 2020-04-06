@@ -1,7 +1,9 @@
 > # Spécifications fonctionnelles Candidats                                    
 
 Vue d’ensemble lors de l’accès sur la partie candidats :
- ![](file:///C:/Users/farah%20maatallah/Desktop/Projet%20Calender/capture/spec1.PNG)
+
+![](https://github.com/StreamlinkTeam/streamlink_contact_manager/blob/master/spec1.PNG)
+
 Détails de la partie fonctionnelle : 
 La partie candidat est le pilier de notre ERP.
 Comment vous le voyez ci-dessus, ce module regroupe l’ensemble des collaborateurs.
