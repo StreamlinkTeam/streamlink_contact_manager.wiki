@@ -1,5 +1,5 @@
 # Wiki
-* https://github.com/StreamlinkTeam/streamlink_contact_manager.wiki.git
+* [Home](https://github.com/StreamlinkTeam/streamlink_contact_manager.wiki.git)
 
 # Calendar
-https://github.com/StreamlinkTeam/streamlink_contact_manager.wiki.git
+[Specification](https://github.com/StreamlinkTeam/streamlink_contact_manager.wiki.git)
