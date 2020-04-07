@@ -40,12 +40,14 @@ Voici un exemple :
  
 
 Nous souhaitons rajouter sur cette interface un bouton « Action » qui servira à : 
+
 * Mentionner un rappel pour recontacter le consultant à une date précise. Ce rappel doit générer un rappel à une ou deux personnes avant 24h ou 48h via un mail qui s’envoi automatiquement de l’ERP vers l’adresse du ou de la commerciale/ Manager …
 * 	Proposer un Test
 * 	Imprimer / Télécharger
 * 	Envoyer un e-mail
 * 	Transférer par un e-mail
 * 	Supprimer le candidat
+
 NB : Pas besoin, pour le moment, de citer toutes les options mentionnées dans la capture ci-dessous. 
  
 
