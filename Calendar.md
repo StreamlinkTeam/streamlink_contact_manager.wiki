@@ -8,7 +8,11 @@
  * **S1.4 Ajouter des pieces jointe(CV,Lettre,Diplôme,...)**
 > S2: Scan CV
 
-> S3: Modifier Candidat
+> S3: Modifier Candidat:
+
+ * **S3.1 Modifier les informations générales,complémentaires, compétences et changer le statut :**
+ * **S3.2 Modifier les informations contractuelles et Contrat RH proposé:**
+ * **S3.3 Modifier les pièces jointes (CV,Lettre,Diplôme,...)**
 
 > S4: Consulter Candidat:
 
@@ -23,3 +27,5 @@ En tant que **responsable RH** je voudrais avoir la possibilité je **visualiser
 En tant que recruteur je voudrais avoir la possibilité je visualiser les détails d'un candidats et de commenter cette candidature. 
 
 > S5: Supprimer un candidat:
+
+> S6: Gérer les commentaires d'un candidat:
