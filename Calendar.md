@@ -3,6 +3,25 @@
 > S1: Ajouter un candidat 
 
  * **S1.1 Ajouter les informations générales et complémentaires:**
+
+En tant que **responsable RH** je voudrais avoir la possibilité d' **Ajouter** les détails  d'un candidats et de **remplir** les champs suivants :
+### Informations générales: 
+
+- Nom*
+- Prénom*
+- Titre*
+- Mail*(avec bouton "+" pour ajouter une autre adresse mail)
+- Tel (avec bouton "+" pour ajouter un numéro tel)
+- Date de naissance 
+- Nationalité 
+- Adresse (lieu -code postal-ville-pays) 
+
+### Informations RH: 
+
+- Etat
+- Département
+- Responsable RH
+
  * **S1.2 Ajouter les informations contractuelles et Contrat RH proposé:**
  * **S1.3 Ajouter les compétences techniques:** 
  * **S1.4 Ajouter des pieces jointe(CV,Lettre,Diplôme,...)**
@@ -16,7 +35,7 @@
 
 > S4: Consulter Candidat:
 
-En tant que **responsable RH** je voudrais avoir la possibilité je **visualiser** les détails d'un candidats et faire les actions suivantes:
+En tant que **responsable RH** je voudrais avoir la possibilité de **visualiser** les détails d'un candidats et faire les actions suivantes:
 1. Convertir
 2. Supprimer
 3. Changer Statut
