@@ -1,6 +1,6 @@
 # vue générique
 
-> S1: Ajouter un candidat 
+> **S1: Ajouter un candidat** 
 
  * **S1.1 Ajouter les informations générales et complémentaires:**
 
@@ -14,17 +14,28 @@ En tant que **responsable RH** je voudrais avoir la possibilité d' **Ajouter** 
 ***
 
  * **S1.2 Ajouter les informations contractuelles et Contrat RH proposé:**
- * **S1.3 Ajouter les compétences techniques:** 
- * **S1.4 Ajouter des pieces jointe(CV,Lettre,Diplôme,...)**
-> S2: Scan CV
 
-> S3: Modifier Candidat:
+En tant que **Responsable RH** je souhaite avoir d’accéder à l'interface Information contractuelle et de remplir ses champs et d'avoir la possibilité de proposé un type du contrat RH.
+
+**les informations contractuelles:** Salaire actuel,salaire demandé, 
+
+**le contrat proposé:** type*,Date début*, Date fin*,Salaire proposé*,..
+
+
+***
+
+ * **S1.3 Ajouter les compétences techniques:** 
+En tant qu'un **Responsable RH** je souhaite avoir la possibilité d'accéder à l'interface Compétence Technique et de remplir ses champs et   
+ * **S1.4 Ajouter des pieces jointe(CV,Lettre,Diplôme,...)**
+> **S2: Scan CV**
+
+> **S3: Modifier Candidat:**
 
  * **S3.1 Modifier les informations générales,complémentaires, compétences et changer le statut :**
  * **S3.2 Modifier les informations contractuelles et Contrat RH proposé:**
  * **S3.3 Modifier les pièces jointes (CV,Lettre,Diplôme,...)**
 ***
-> S4: Consulter Candidat:
+> **S4: Consulter Candidat:**
 
 En tant que **responsable RH** je voudrais avoir la possibilité de **visualiser** les détails d'un candidats et faire les actions suivantes:
 1. Convertir
@@ -38,7 +49,8 @@ En tant que recruteur je voudrais avoir la possibilité je visualiser les détai
 
 ***
 
-> S5: Gérer les Actions d'un candidat:
+> **S5: Gérer les Actions d'un candidat:**
+
 En tant que **Responsable RH** souhaitons rajouter sur cette interface un bouton « Action » qui servira à : 
 1. Notifier*
 2. Proposer un Test
@@ -47,9 +59,12 @@ En tant que **Responsable RH** souhaitons rajouter sur cette interface un bouton
 5. Transférer par un e-mail
 
 (*)Notifier: Mentionner un rappel pour recontacter le consultant à une date précise. Ce rappel doit générer un rappel à une ou deux personnes avant 24h ou 48h via un mail qui s’envoi automatiquement de l’ERP vers l’adresse du ou de la commerciale/ Manager …
-> S6: Gérer les commentaires d'un candidat:
 
-> S7: Supprimer un candidat:
+***
+
+> **S6: Gérer les commentaires d'un candidat:**
+
+> **S7: Supprimer un candidat:**
 
 En tant que **responsable RH** je voudrais avoir la possibilité de **Supprimer** un candidats ajouter par erreur.
 
