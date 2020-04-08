@@ -10,6 +10,7 @@ En tant que **responsable RH** je voudrais avoir la possibilité d' **Ajouter** 
 
 **Informations RH:** (Etat (par défauts en cours), Département, Responsable RH, Responsable manager, Mobilité, Disponibilité).
 
+![](https://github.com/StreamlinkTeam/streamlink_contact_manager/blob/master/Maquet%20S1.1-Page-2.png)
 ***
 
  * **S1.2 Ajouter les informations contractuelles et Contrat RH proposé:**
