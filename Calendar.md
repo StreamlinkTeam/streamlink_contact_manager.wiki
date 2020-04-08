@@ -17,7 +17,7 @@ En tant que **responsable RH** je voudrais avoir la possibilité d' **Ajouter** 
 
 En tant que **Responsable RH** je souhaite avoir d’accéder à l'interface Information contractuelle et de remplir ses champs et d'avoir la possibilité de proposé un type du contrat RH.
 
-**les informations contractuelles:** Salaire actuel,salaire demandé, 
+**les informations contractuelles:** Salaire actuel,salaire souhaité,devise..
 
 **le contrat proposé:** type*,Date début*, Date fin*,Salaire proposé*,..
 
@@ -25,8 +25,13 @@ En tant que **Responsable RH** je souhaite avoir d’accéder à l'interface Inf
 ***
 
  * **S1.3 Ajouter les compétences techniques:** 
-En tant qu'un **Responsable RH** je souhaite avoir la possibilité d'accéder à l'interface Compétence Technique et de remplir ses champs et   
+En tant qu'un **Responsable RH** je souhaite avoir la possibilité d'accéder à l'interface Compétence Technique et de remplir ses champs. 
+le responsable RH peut ajouter une évaluation technique ou RH, l’évaluation est caractérisé par une date,un type, une note et un commentaire si il existe.
+
+***
+
  * **S1.4 Ajouter des pieces jointe(CV,Lettre,Diplôme,...)**
+
 > **S2: Scan CV**
 
 > **S3: Modifier Candidat:**
