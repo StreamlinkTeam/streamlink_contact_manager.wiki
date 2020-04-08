@@ -25,6 +25,7 @@ En tant que **Responsable RH** je souhaite avoir d’accéder à l'interface Inf
 ***
 
  * **S1.3 Ajouter les compétences techniques:** 
+
 En tant qu'un **Responsable RH** je souhaite avoir la possibilité d'accéder à l'interface Compétence Technique et de remplir ses champs. 
 le responsable RH peut ajouter une évaluation technique ou RH, l’évaluation est caractérisé par une date,un type, une note et un commentaire si il existe.
 
