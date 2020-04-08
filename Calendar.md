@@ -5,22 +5,12 @@
  * **S1.1 Ajouter les informations générales et complémentaires:**
 
 En tant que **responsable RH** je voudrais avoir la possibilité d' **Ajouter** les détails  d'un candidats et de **remplir** les champs suivants :
-### Informations générales: 
 
-- Nom*
-- Prénom*
-- Titre*
-- Mail*(avec bouton "+" pour ajouter une autre adresse mail)
-- Tel (avec bouton "+" pour ajouter un numéro tel)
-- Date de naissance 
-- Nationalité 
-- Adresse (lieu -code postal-ville-pays) 
+**Informations générales:**(Nom*, Prénom*, Titre*,Mail*(avec bouton "+" pour ajouter une autre adresse mail), Tel (avec bouton "+" pour ajouter un numéro tel),Date de naissance, Nationalité, Adresse (lieu -code postal-ville-pays)). 
 
-### Informations RH: 
+**Informations RH:** (Etat (par défauts en cours), Département, Responsable RH, Responsable manager, Mobilité, Disponibilité).
 
-- Etat
-- Département
-- Responsable RH
+***
 
  * **S1.2 Ajouter les informations contractuelles et Contrat RH proposé:**
  * **S1.3 Ajouter les compétences techniques:** 
