@@ -38,4 +38,6 @@ En tant que recruteur je voudrais avoir la possibilité je visualiser les détai
 
 > S5: Supprimer un candidat:
 
+En tant que **responsable RH** je voudrais avoir la possibilité de **Supprimer** un candidats ajouter par erreur.
+
 > S6: Gérer les commentaires d'un candidat:
