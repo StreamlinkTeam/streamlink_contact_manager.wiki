@@ -23,7 +23,7 @@ En tant que **responsable RH** je voudrais avoir la possibilité d' **Ajouter** 
  * **S3.1 Modifier les informations générales,complémentaires, compétences et changer le statut :**
  * **S3.2 Modifier les informations contractuelles et Contrat RH proposé:**
  * **S3.3 Modifier les pièces jointes (CV,Lettre,Diplôme,...)**
-
+***
 > S4: Consulter Candidat:
 
 En tant que **responsable RH** je voudrais avoir la possibilité de **visualiser** les détails d'un candidats et faire les actions suivantes:
@@ -36,8 +36,20 @@ En tant que **responsable RH** je voudrais avoir la possibilité de **visualiser
 
 En tant que recruteur je voudrais avoir la possibilité je visualiser les détails d'un candidats et de commenter cette candidature. 
 
-> S5: Supprimer un candidat:
+***
+
+> S5: Gérer les Actions d'un candidat:
+En tant que **Responsable RH** souhaitons rajouter sur cette interface un bouton « Action » qui servira à : 
+1. Notifier*
+2. Proposer un Test
+3. Imprimer / Télécharger
+4. Envoyer un e-mail
+5. Transférer par un e-mail
+
+(*)Notifier: Mentionner un rappel pour recontacter le consultant à une date précise. Ce rappel doit générer un rappel à une ou deux personnes avant 24h ou 48h via un mail qui s’envoi automatiquement de l’ERP vers l’adresse du ou de la commerciale/ Manager …
+> S6: Gérer les commentaires d'un candidat:
+
+> S7: Supprimer un candidat:
 
 En tant que **responsable RH** je voudrais avoir la possibilité de **Supprimer** un candidats ajouter par erreur.
 
-> S6: Gérer les commentaires d'un candidat:
