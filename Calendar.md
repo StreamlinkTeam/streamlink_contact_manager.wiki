@@ -15,7 +15,7 @@ En tant que **responsable RH** je voudrais avoir la possibilité d' **Ajouter** 
 
  * **S1.2 Ajouter les informations contractuelles et Contrat RH proposé:**
 
-En tant que **Responsable RH** je souhaite avoir d’accéder à l'interface Information contractuelle et de remplir ses champs et d'avoir la possibilité de proposé un type du contrat RH.
+En tant que **Responsable RH** je souhaite avoir la possibilité d’accéder à l'interface Information contractuelle et de remplir ses champs et d'avoir la possibilité de proposé un type du contrat RH.
 
 **les informations contractuelles:** Salaire actuel,salaire souhaité,devise,type contrat souhaité..
 
