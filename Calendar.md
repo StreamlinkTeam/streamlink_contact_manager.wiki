@@ -36,10 +36,106 @@ le responsable RH peut ajouter une évaluation technique ou RH, l’évaluation 
 > **S2: Scan CV**
 
 > **S3: Modifier Candidat:**
+En tant que Responsable RH, je souhaite pourvoir modifier les données d’un candidat. Je peux modifier tous les onglets (Informations générales, coordonnées, compétences, contrat, évaluation) et enregistrer les modifications apportées en cliquant sur le bouton « Enregistrer ». Je peux aussi annuler une modification en cours à l’aide du bouton « Annuler »
 
  * **S3.1 Modifier les informations générales,complémentaires, compétences et changer le statut :**
+
+**Fonctionnalité : Modifier Candidat**
+
+Scénario 1 : Modifier les informations générales d’un candidat 
+
+Étant donné que je dispose d’un compte utilisateur « Admin »
+
+Quand j’accède au menu « Candidat » 
+
+Et que je choisi un candidat à modifier
+
+Et que je clique sur le bouton de modification 
+
+Et que j’accède à l’onglet **« Informations Générales »**
+
+Et que je modifie les champs à modifier dans le volet « Informations » ou « Informations complémentaires »
+
+Et que je clique sur le bouton « Enregistrer » du formulaire
+
+Alors les modifications apportées sont enregistrées et mises à jour
+
+Et la page est rafraîchit avec les données mis à jour
+
  * **S3.2 Modifier les informations contractuelles et Contrat RH proposé:**
+
+**Fonctionnalité : Modifier Candidat**
+
+Scénario 1 : Modifier les informations contractuelles
+
+Étant donné que je dispose d’un compte utilisateur « Admin »
+
+Quand j’accède au menu « Candidat » 
+
+Et que je choisi un candidat à modifier
+
+Et que je clique sur le bouton de modification 
+
+Et que j’accède à l’onglet **« Contrat »**
+
+Et que je modifie les champs à modifier dans le volet «  Informations Contractuelles »
+
+Et que je clique sur le bouton « Enregistrer » du formulaire
+
+Alors les informations contractuelles sont enregistrées et mises à jour
+
+Et la page est rafraîchit avec les données mis à jour
+
+
+
+**Fonctionnalité : Modifier Candidat** 
+
+Scénario 2 : Modifier le contrat RH proposé 
+
+Étant donné que je dispose d’un compte utilisateur « Admin »
+
+Quand j’accède au menu « Candidat » 
+
+Et que je choisi un candidat à modifier
+
+Et que je clique sur le bouton de modification 
+
+Et que j’accède à l’onglet « Contrat »
+
+Et que je clique sur le bouton de modification
+
+Et que je modifie les champs à modifier dans le volet **« Contrat RH proposé »**
+
+Et que je clique sur le bouton « Enregistrer » du volet
+
+Alors le contrat RH proposé est mis à jour
+
+Et la page est rafraîchit avec les données mis à jour
+
  * **S3.3 Modifier les pièces jointes (CV,Lettre,Diplôme,...)**
+
+**Fonctionnalité : Modifier Candidat**
+ 
+Scénario 3 : Modifier la pièce jointe
+
+Étant donné que je dispose d’un compte utilisateur « Admin »
+
+Quand j’accède au menu « Candidat » 
+
+Et que je choisi un candidat à modifier
+
+Et que je clique sur le bouton de modification 
+
+Et que j’accède à l’onglet **« Compétences »**
+
+Et que je clique sur « Choisir un fichier » 
+
+Et que je choisi un nouveau fichier 
+
+Et que je clique sur le bouton « Enregistrer » du volet « Profile Technique »
+
+Alors la pièce jointe du candidat est mis à jour
+
 ***
 > **S4: Consulter Candidat:**
 
