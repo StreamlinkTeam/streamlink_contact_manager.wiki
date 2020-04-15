@@ -31,8 +31,6 @@ le responsable RH peut ajouter une évaluation technique ou RH, l’évaluation 
 
 ***
 
- * **S1.4 Ajouter des pieces jointe(CV,Lettre,Diplôme,...)**
-
 > **S2: Scan CV**
 
 > **S3: Modifier Candidat:**
