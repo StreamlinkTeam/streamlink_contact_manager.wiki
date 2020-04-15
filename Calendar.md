@@ -38,6 +38,7 @@ Si on clique sur le bouton  "Scanner un CV" une interface "choisir un CV" s'affi
 ***
 
 > **S3: Modifier Candidat:**
+
 En tant que Responsable RH, je souhaite pourvoir modifier les données d’un candidat. Je peux modifier tous les onglets (Informations générales, coordonnées, compétences, contrat, évaluation) et enregistrer les modifications apportées en cliquant sur le bouton « Enregistrer ». Je peux aussi annuler une modification en cours à l’aide du bouton « Annuler »
 
  * **S3.1 Modifier les informations générales,complémentaires, compétences et changer le statut :**
