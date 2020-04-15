@@ -32,6 +32,11 @@ le responsable RH peut ajouter une évaluation technique ou RH, l’évaluation 
 
 > **S2: Scan CV**
 
+En tant que Responsable RH, je souhaite pourvoir Ajouter un candidat et remplir ses informations en scannant son CV.
+Si on clique sur le bouton  "Scanner un CV" une interface "choisir un CV" s'affichera et l'utilisateur peut choisir un fichier depuis son ordinateur,et cliquer sur "Ajouter", l’utilisateur peut "Annuler" cette opération et retourner a la page principale.   
+
+***
+
 > **S3: Modifier Candidat:**
 En tant que Responsable RH, je souhaite pourvoir modifier les données d’un candidat. Je peux modifier tous les onglets (Informations générales, coordonnées, compétences, contrat, évaluation) et enregistrer les modifications apportées en cliquant sur le bouton « Enregistrer ». Je peux aussi annuler une modification en cours à l’aide du bouton « Annuler »
 
